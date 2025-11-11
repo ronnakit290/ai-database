@@ -13,6 +13,10 @@ function activate(context) {
   register(require("./commands/aiSelectModel"));
   register(require("./commands/generateEntity"));
   register(require("./commands/parseJsonToTable"));
+  register(require("./commands/setDatabaseUrl"));
+  register(require("./commands/dbListTables"));
+  register(require("./commands/dbListColumns"));
+  register(require("./commands/aiGenerateCode"));
 }
 
 function deactivate() {}

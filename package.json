@@ -29,6 +29,18 @@
     }, {
       "command": "ai-database.parseJsonToTable",
       "title": "AI Parse JSON to Table"
+    }, {
+      "command": "ai-database.setDatabaseUrl",
+      "title": "DB Set Database URL"
+    }, {
+      "command": "ai-database.dbListTables",
+      "title": "DB List Tables"
+    }, {
+      "command": "ai-database.dbListColumns",
+      "title": "DB List Columns"
+    }, {
+      "command": "ai-database.aiGenerateCode",
+      "title": "AI Generate Code"
     }],
     "configuration": {
       "title": "AI Database",
@@ -52,7 +64,10 @@
     "test": "vscode-test"
   },
   "dependencies": {
-    "openai": "^4.0.0"
+    "mongodb": "^7.0.0",
+    "mysql2": "^3.15.3",
+    "openai": "^6.8.1",
+    "pg": "^8.16.3"
   },
   "devDependencies": {
     "@types/vscode": "^1.105.0",
