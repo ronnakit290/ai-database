@@ -1,0 +1,23 @@
+ 
+ 
+
+function activate(context) {
+  console.log('Congratulations, your extension "ai-database" is now active!');
+  const register = (factory) => {
+    const d = factory(context);
+    context.subscriptions.push(d);
+  };
+  register(require("./commands/helloWorld"));
+  register(require("./commands/aiApiKeys"));
+  register(require("./commands/aiSetBaseUrlDefaultOpenAI"));
+  register(require("./commands/aiSelectModel"));
+  register(require("./commands/generateEntity"));
+  register(require("./commands/parseJsonToTable"));
+}
+
+function deactivate() {}
+
+module.exports = {
+  activate,
+  deactivate,
+};

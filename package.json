@@ -1,0 +1,65 @@
+{
+  "name": "ai-database",
+  "displayName": "ai-database",
+  "description": "",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [{
+      "command": "ai-database.helloWorld",
+      "title": "Hello World"
+    }, {
+      "command": "ai-database.aiApiKeys",
+      "title": "Ai API Keys"
+    }, {
+      "command": "ai-database.aiSetBaseUrlDefaultOpenAI",
+      "title": "Ai Set Base URL Default openai"
+    }, {
+      "command": "ai-database.aiSelectModel",
+      "title": "Ai Select Model"
+    }, {
+      "command": "ai-database.generateEntity",
+      "title": "AI Generate DB Entity"
+    }, {
+      "command": "ai-database.parseJsonToTable",
+      "title": "AI Parse JSON to Table"
+    }],
+    "configuration": {
+      "title": "AI Database",
+      "properties": {
+        "ai-database.baseUrl": {
+          "type": "string",
+          "default": "https://api.openai.com/v1",
+          "description": "Base URL for the AI API"
+        },
+        "ai-database.model": {
+          "type": "string",
+          "default": "gpt-4o-mini",
+          "description": "Selected AI model"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "vscode-test"
+  },
+  "dependencies": {
+    "openai": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.105.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "eslint": "^9.34.0",
+    "@vscode/test-cli": "^0.0.11",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
