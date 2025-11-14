@@ -1,8 +1,9 @@
 {
   "name": "ai-database",
   "displayName": "ai-database",
+  "repository": "https://github.com/ronnakit290/ai-database.git",
   "description": "",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "engines": {
     "vscode": "^1.105.0"
   },
@@ -10,38 +11,81 @@
     "Other"
   ],
   "main": "./extension.js",
+  "activationEvents": [
+    "onCommand:ai-database.helloWorld",
+    "onCommand:ai-database.aiApiKeys",
+    "onCommand:ai-database.aiSetBaseUrlDefaultOpenAI",
+    "onCommand:ai-database.aiSelectModel",
+    "onCommand:ai-database.generateEntity",
+    "onCommand:ai-database.parseJsonToTable",
+    "onCommand:ai-database.setDatabaseUrl",
+    "onCommand:ai-database.dbListTables",
+    "onCommand:ai-database.dbListColumns",
+    "onCommand:ai-database.aiGenerateCode",
+    "onCommand:ai-database.bumpPackageVersion",
+    "onCommand:ai-database.generateFromDbTemplate",
+    "onCommand:ai-database.generateFromDbTemplateHistory",
+    "onCommand:ai-database.loopColumnsFromSelection"
+  ],
   "contributes": {
-    "commands": [{
-      "command": "ai-database.helloWorld",
-      "title": "Hello World"
-    }, {
-      "command": "ai-database.aiApiKeys",
-      "title": "Ai API Keys"
-    }, {
-      "command": "ai-database.aiSetBaseUrlDefaultOpenAI",
-      "title": "Ai Set Base URL Default openai"
-    }, {
-      "command": "ai-database.aiSelectModel",
-      "title": "Ai Select Model"
-    }, {
-      "command": "ai-database.generateEntity",
-      "title": "AI Generate DB Entity"
-    }, {
-      "command": "ai-database.parseJsonToTable",
-      "title": "AI Parse JSON to Table"
-    }, {
-      "command": "ai-database.setDatabaseUrl",
-      "title": "DB Set Database URL"
-    }, {
-      "command": "ai-database.dbListTables",
-      "title": "DB List Tables"
-    }, {
-      "command": "ai-database.dbListColumns",
-      "title": "DB List Columns"
-    }, {
-      "command": "ai-database.aiGenerateCode",
-      "title": "AI Generate Code"
-    }],
+    "commands": [
+      {
+        "command": "ai-database.helloWorld",
+        "title": "Hello World"
+      },
+      {
+        "command": "ai-database.aiApiKeys",
+        "title": "Ai API Keys"
+      },
+      {
+        "command": "ai-database.aiSetBaseUrlDefaultOpenAI",
+        "title": "Ai Set Base URL Default openai"
+      },
+      {
+        "command": "ai-database.aiSelectModel",
+        "title": "Ai Select Model"
+      },
+      {
+        "command": "ai-database.generateEntity",
+        "title": "AI Generate DB Entity"
+      },
+      {
+        "command": "ai-database.parseJsonToTable",
+        "title": "AI Parse JSON to Table"
+      },
+      {
+        "command": "ai-database.setDatabaseUrl",
+        "title": "DB Set Database URL"
+      },
+      {
+        "command": "ai-database.dbListTables",
+        "title": "DB List Tables"
+      },
+      {
+        "command": "ai-database.dbListColumns",
+        "title": "DB List Columns"
+      },
+      {
+        "command": "ai-database.aiGenerateCode",
+        "title": "AI Generate Code"
+      },
+      {
+        "command": "ai-database.bumpPackageVersion",
+        "title": "Package Bump Version"
+      },
+      {
+        "command": "ai-database.generateFromDbTemplate",
+        "title": "DB Generate From Template"
+      },
+      {
+        "command": "ai-database.generateFromDbTemplateHistory",
+        "title": "DB Generate From Template History"
+      },
+      {
+        "command": "ai-database.loopColumnsFromSelection",
+        "title": "DB Loop Columns From Selection"
+      }
+    ],
     "configuration": {
       "title": "AI Database",
       "properties": {

@@ -17,6 +17,10 @@ function activate(context) {
   register(require("./commands/dbListTables"));
   register(require("./commands/dbListColumns"));
   register(require("./commands/aiGenerateCode"));
+  register(require("./commands/bumpPackageVersion"));
+  register(require("./commands/generateFromDbTemplate"));
+  register(require("./commands/generateFromDbTemplateHistory"));
+  register(require("./commands/loopColumnsFromSelection"));
 }
 
 function deactivate() {}
